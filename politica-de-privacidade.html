@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Evolução</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade do Evolução</h1>
+  <p class="atualizado">Última atualização: <span class="pendente">[data de publicação]</span> — texto baseado na Lei Geral de Proteção de Dados (LGPD)</p>
+
+  <div class="aviso">
+    Este documento ainda está em revisão jurídica e pode mudar antes do lançamento do app.
+  </div>
+
+  <h2>1. Quem é o controlador dos seus dados</h2>
+  <p>Para fins da LGPD, o controlador dos dados tratados pelo Evolução é <strong>Gabriel do Amaral de Oliveira</strong>, pessoa física, contato: <strong>amaralswift@gmail.com</strong>.</p>
+
+  <h2>2. O princípio central: o dado clínico nunca sai do seu aparelho</h2>
+  <p>O Evolução foi desenhado para que o dado mais sensível que ele lida — o conteúdo das suas sessões e dos seus pacientes — nunca precise sair do seu iPhone. Nenhuma transcrição de áudio, nenhum texto ditado e nenhuma nota gerada passa por servidores nossos ou de terceiros. Isso é uma decisão de arquitetura, não só uma promessa: o app usa exclusivamente os recursos de IA que rodam no próprio aparelho (o SpeechAnalyzer da Apple para transcrição de voz, e o modelo local do Apple Intelligence — Foundation Models — para estruturar a nota), e não faz nenhuma chamada de rede com esse conteúdo.</p>
+
+  <h2>3. Quais dados o app trata, e onde cada um fica</h2>
+  <table>
+    <tr><th>Dado</th><th>O que é</th><th>Onde fica</th><th>Sai do aparelho?</th></tr>
+    <tr>
+      <td>Conteúdo clínico</td>
+      <td>Ditado, transcrição, notas, dados de pacientes como nome e histórico</td>
+      <td>Banco de dados local do app (SwiftData), no seu iPhone</td>
+      <td>Não</td>
+    </tr>
+    <tr>
+      <td>Consultas e agenda</td>
+      <td>Data, horário e paciente de cada consulta, status de comparecimento (se você usar essa função)</td>
+      <td>Local, no seu iPhone</td>
+      <td>Não</td>
+    </tr>
+    <tr>
+      <td>Evento no Calendário do sistema</td>
+      <td>Um evento criado no app Calendário nativo do iOS (se você ativar essa opção em Ajustes)</td>
+      <td>No seu iPhone, gerenciado pelo próprio iOS</td>
+      <td>Não — integração local entre dois apps do seu aparelho, nunca passa por nós</td>
+    </tr>
+    <tr>
+      <td>Assinatura e pagamento</td>
+      <td>Status da sua assinatura (ativa, em teste, etc.)</td>
+      <td>Verificado pelo app diretamente com a Apple (StoreKit); dados de cartão ficam só com a Apple</td>
+      <td>Vai para a Apple (processadora do pagamento), nunca para nós</td>
+    </tr>
+    <tr>
+      <td>Dados biométricos (Face ID)</td>
+      <td>Usados só para desbloquear o app, se você ativar essa opção</td>
+      <td>Gerenciados pelo próprio iOS (Secure Enclave)</td>
+      <td>Não — o Evolução nunca recebe o dado biométrico em si, só a confirmação "autenticado"</td>
+    </tr>
+  </table>
+  <p>Não coletamos analytics, não usamos rastreadores, não temos SDKs de terceiros no app e não operamos nenhum servidor que receba esses dados.</p>
+
+  <h2>4. Por que tratamos cada dado (base legal, LGPD)</h2>
+  <ul>
+    <li><strong>Conteúdo clínico e de agenda</strong>: tratado para a finalidade de permitir que você, profissional, registre e organize o atendimento dos seus pacientes — execução do contrato de uso do app (art. 7º, V). Diante dos seus pacientes, o controlador desse dado de saúde é você (ver item 5), não nós.</li>
+    <li><strong>Assinatura</strong>: tratado para viabilizar a cobrança do serviço — execução de contrato (art. 7º, V).</li>
+    <li><strong>Biometria (Face ID)</strong>: tratado para proteger o acesso ao app — seu consentimento explícito ao ativar a opção (art. 7º, I), e o dado biométrico em si nunca chega até nós.</li>
+  </ul>
+
+  <h2>5. Dados sensíveis de pacientes: seu papel como profissional</h2>
+  <p>O conteúdo que você insere no Evolução sobre seus pacientes é dado de saúde — dado sensível nos termos do art. 11 da LGPD. Diante dos seus pacientes, <strong>você é o controlador desses dados</strong>, não nós: o Evolução é a ferramenta local que você usa para processá-los, como um bloco de notas mais inteligente, sem ter acesso a esse conteúdo em nenhum momento. Cabe a você obter o consentimento adequado dos seus pacientes e cumprir as obrigações de confidencialidade da sua profissão, exatamente como caberia com um prontuário em papel ou em qualquer outro sistema que você escolhesse usar.</p>
+
+  <h2>6. Como seus dados são protegidos no aparelho</h2>
+  <ul>
+    <li>As notas ficam num banco de dados local protegido com a proteção de arquivo do iOS (<code>.completeUntilFirstUserAuthentication</code>) — os dados ficam criptografados até o primeiro desbloqueio do aparelho depois de reiniciado.</li>
+    <li>As notas são <strong>excluídas do backup do iCloud</strong> por padrão — não sobem para a nuvem nem mesmo no backup automático do seu iPhone.</li>
+    <li>Se você ativar o bloqueio por Face ID nas configurações, o conteúdo das notas só é acessível depois da autenticação biométrica.</li>
+  </ul>
+
+  <h2>7. Por quanto tempo guardamos os dados</h2>
+  <p>Nós, como desenvolvedores, não guardamos nenhum dado clínico seu — ele nunca chega a nós. No seu aparelho, os dados ficam enquanto você mantiver o app instalado e não os apagar. Apagar uma nota dentro do app remove o registro do seu aparelho. <strong>Desinstalar o app remove todos os dados locais do Evolução do seu iPhone</strong>, de forma definitiva (exceto um backup manual que você mesmo tenha feito do aparelho fora do app).</p>
+
+  <h2>8. Com quem compartilhamos dados</h2>
+  <ul>
+    <li><strong>Apple</strong>: processa o pagamento da assinatura (StoreKit/App Store) e fornece os modelos de IA on-device e os recursos do sistema (Calendário, Face ID) que o app usa localmente. A Apple tem sua própria política de privacidade para esses serviços.</li>
+    <li><strong>Mais ninguém.</strong> Não vendemos, alugamos ou compartilhamos dados de pacientes com terceiros, porque nunca os recebemos em primeiro lugar.</li>
+  </ul>
+
+  <h2>9. Seus direitos como titular (LGPD, art. 18)</h2>
+  <p>Como não guardamos dados clínicos seus, a maior parte dos seus direitos de titular (acesso, correção, exclusão) você já exerce diretamente no app, no seu aparelho — não precisa nos pedir nada para ver, corrigir ou apagar uma nota. Para qualquer outro pedido relacionado à LGPD (por exemplo, sobre os poucos dados que trocamos com a Apple para viabilizar a assinatura), escreva para <strong>amaralswift@gmail.com</strong>.</p>
+
+  <h2>10. Crianças e adolescentes</h2>
+  <p>O Evolução é destinado a profissionais de saúde mental, não ao uso por crianças ou adolescentes.</p>
+
+  <h2>11. Alterações a esta política</h2>
+  <p>Podemos atualizar esta política para refletir mudanças no app ou na lei. Mudanças relevantes serão avisadas dentro do app antes de entrarem em vigor.</p>
+
+  <h2>12. Contato</h2>
+  <p>Para qualquer dúvida sobre esta política ou sobre o tratamento de dados no Evolução: <strong>amaralswift@gmail.com</strong>.</p>
+
+  <a class="voltar" href="index.html">&larr; Voltar</a>
+</main>
+<footer>Evolução — contato: amaralswift@gmail.com</footer>
+</body>
+</html>
