@@ -3,100 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade — Evolução</title>
+<title>Política de Privacidade — Alinhavo</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <h1>Política de Privacidade do Evolução</h1>
-  <p class="atualizado">Última atualização: 24 de novembro de 2026 — texto baseado na Lei Geral de Proteção de Dados (LGPD)</p>
-
-  <div class="aviso">
-    Este documento ainda está em revisão jurídica e pode mudar antes do lançamento do app.
-  </div>
-
-  <h2>1. Quem é o controlador dos seus dados</h2>
-  <p>Para fins da LGPD, o controlador dos dados tratados pelo Evolução é <strong>Gabriel do Amaral de Oliveira</strong>, pessoa física, contato: <strong>amaralswift@gmail.com</strong>.</p>
-
-  <h2>2. O princípio central: o dado clínico nunca sai do seu aparelho</h2>
-  <p>O Evolução foi desenhado para que o dado mais sensível que ele lida — o conteúdo das suas sessões e dos seus pacientes — nunca precise sair do seu iPhone. Nenhuma transcrição de áudio, nenhum texto ditado e nenhuma nota gerada passa por servidores nossos ou de terceiros. Isso é uma decisão de arquitetura, não só uma promessa: o app usa exclusivamente os recursos de IA que rodam no próprio aparelho (o SpeechAnalyzer da Apple para transcrição de voz, e o modelo local do Apple Intelligence — Foundation Models — para estruturar a nota), e não faz nenhuma chamada de rede com esse conteúdo.</p>
-
-  <h2>3. Quais dados o app trata, e onde cada um fica</h2>
-  <table>
-    <tr><th>Dado</th><th>O que é</th><th>Onde fica</th><th>Sai do aparelho?</th></tr>
-    <tr>
-      <td>Conteúdo clínico</td>
-      <td>Ditado, transcrição, notas, dados de pacientes como nome e histórico</td>
-      <td>Banco de dados local do app (SwiftData), no seu iPhone</td>
-      <td>Não</td>
-    </tr>
-    <tr>
-      <td>Consultas e agenda</td>
-      <td>Data, horário e paciente de cada consulta, status de comparecimento (se você usar essa função)</td>
-      <td>Local, no seu iPhone</td>
-      <td>Não</td>
-    </tr>
-    <tr>
-      <td>Evento no Calendário do sistema</td>
-      <td>Um evento criado no app Calendário nativo do iOS (se você ativar essa opção em Ajustes)</td>
-      <td>No seu iPhone, gerenciado pelo próprio iOS</td>
-      <td>Não — integração local entre dois apps do seu aparelho, nunca passa por nós</td>
-    </tr>
-    <tr>
-      <td>Assinatura e pagamento</td>
-      <td>Status da sua assinatura (ativa, em teste, etc.)</td>
-      <td>Verificado pelo app diretamente com a Apple (StoreKit); dados de cartão ficam só com a Apple</td>
-      <td>Vai para a Apple (processadora do pagamento), nunca para nós</td>
-    </tr>
-    <tr>
-      <td>Dados biométricos (Face ID)</td>
-      <td>Usados só para desbloquear o app, se você ativar essa opção</td>
-      <td>Gerenciados pelo próprio iOS (Secure Enclave)</td>
-      <td>Não — o Evolução nunca recebe o dado biométrico em si, só a confirmação "autenticado"</td>
-    </tr>
-  </table>
-  <p>Não coletamos analytics, não usamos rastreadores, não temos SDKs de terceiros no app e não operamos nenhum servidor que receba esses dados.</p>
-
-  <h2>4. Por que tratamos cada dado (base legal, LGPD)</h2>
-  <ul>
-    <li><strong>Conteúdo clínico e de agenda</strong>: tratado para a finalidade de permitir que você, profissional, registre e organize o atendimento dos seus pacientes — execução do contrato de uso do app (art. 7º, V). Diante dos seus pacientes, o controlador desse dado de saúde é você (ver item 5), não nós.</li>
-    <li><strong>Assinatura</strong>: tratado para viabilizar a cobrança do serviço — execução de contrato (art. 7º, V).</li>
-    <li><strong>Biometria (Face ID)</strong>: tratado para proteger o acesso ao app — seu consentimento explícito ao ativar a opção (art. 7º, I), e o dado biométrico em si nunca chega até nós.</li>
-  </ul>
-
-  <h2>5. Dados sensíveis de pacientes: seu papel como profissional</h2>
-  <p>O conteúdo que você insere no Evolução sobre seus pacientes é dado de saúde — dado sensível nos termos do art. 11 da LGPD. Diante dos seus pacientes, <strong>você é o controlador desses dados</strong>, não nós: o Evolução é a ferramenta local que você usa para processá-los, como um bloco de notas mais inteligente, sem ter acesso a esse conteúdo em nenhum momento. Cabe a você obter o consentimento adequado dos seus pacientes e cumprir as obrigações de confidencialidade da sua profissão, exatamente como caberia com um prontuário em papel ou em qualquer outro sistema que você escolhesse usar.</p>
-
-  <h2>6. Como seus dados são protegidos no aparelho</h2>
-  <ul>
-    <li>As notas ficam num banco de dados local protegido com a proteção de arquivo do iOS (<code>.completeUntilFirstUserAuthentication</code>) — os dados ficam criptografados até o primeiro desbloqueio do aparelho depois de reiniciado.</li>
-    <li>As notas são <strong>excluídas do backup do iCloud</strong> por padrão — não sobem para a nuvem nem mesmo no backup automático do seu iPhone.</li>
-    <li>Se você ativar o bloqueio por Face ID nas configurações, o conteúdo das notas só é acessível depois da autenticação biométrica.</li>
-  </ul>
-
-  <h2>7. Por quanto tempo guardamos os dados</h2>
-  <p>Nós, como desenvolvedores, não guardamos nenhum dado clínico seu — ele nunca chega a nós. No seu aparelho, os dados ficam enquanto você mantiver o app instalado e não os apagar. Apagar uma nota dentro do app remove o registro do seu aparelho. <strong>Desinstalar o app remove todos os dados locais do Evolução do seu iPhone</strong>, de forma definitiva (exceto um backup manual que você mesmo tenha feito do aparelho fora do app).</p>
-
-  <h2>8. Com quem compartilhamos dados</h2>
-  <ul>
-    <li><strong>Apple</strong>: processa o pagamento da assinatura (StoreKit/App Store) e fornece os modelos de IA on-device e os recursos do sistema (Calendário, Face ID) que o app usa localmente. A Apple tem sua própria política de privacidade para esses serviços.</li>
-    <li><strong>Mais ninguém.</strong> Não vendemos, alugamos ou compartilhamos dados de pacientes com terceiros, porque nunca os recebemos em primeiro lugar.</li>
-  </ul>
-
-  <h2>9. Seus direitos como titular (LGPD, art. 18)</h2>
-  <p>Como não guardamos dados clínicos seus, a maior parte dos seus direitos de titular (acesso, correção, exclusão) você já exerce diretamente no app, no seu aparelho — não precisa nos pedir nada para ver, corrigir ou apagar uma nota. Para qualquer outro pedido relacionado à LGPD (por exemplo, sobre os poucos dados que trocamos com a Apple para viabilizar a assinatura), escreva para <strong>amaralswift@gmail.com</strong>.</p>
-
-  <h2>10. Crianças e adolescentes</h2>
-  <p>O Evolução é destinado a profissionais de saúde mental, não ao uso por crianças ou adolescentes.</p>
-
-  <h2>11. Alterações a esta política</h2>
-  <p>Podemos atualizar esta política para refletir mudanças no app ou na lei. Mudanças relevantes serão avisadas dentro do app antes de entrarem em vigor.</p>
-
-  <h2>12. Contato e Encarregado (DPO)</h2>
-  <p>Não há, até o momento, um Encarregado de Proteção de Dados (DPO) formalmente nomeado. Para qualquer dúvida sobre esta política ou sobre o tratamento de dados no Evolução: <strong>amaralswift@gmail.com</strong>.</p>
-
-  <a class="voltar" href="index.html">&larr; Voltar</a>
+<h1>Política de Privacidade do Alinhavo</h1>
+<p class="atualizado">Última atualização: 29 de novembro de 2026</p>
+<h2>1. Quem é o controlador dos seus dados</h2>
+<p>Para fins da Lei Geral de Proteção de Dados (LGPD), o controlador dos dados tratados pelo Alinhavo é <strong>Gabriel do Amaral de Oliveira</strong>, pessoa física, contato: <strong>amaralswift@gmail.com</strong>.</p>
+<h2>2. O princípio central: o conteúdo clínico não sai do seu aparelho</h2>
+<p>O Alinhavo foi desenhado para que o dado mais sensível que ele trata (o conteúdo das suas sessões) fique no seu iPhone. Nenhum áudio, nenhuma transcrição e nenhuma nota passa por servidores nossos ou de terceiros. O app usa só recursos de IA que rodam no próprio aparelho: o reconhecimento de fala da Apple para transcrever o ditado e o modelo local da Apple Intelligence para organizar a nota. O app não faz nenhuma chamada de rede com conteúdo clínico.</p>
+<p>O conteúdo só sai do app quando <strong>você</strong> decide: ao exportar um PDF, compartilhar ou copiar o texto de uma nota (ver item 7).</p>
+<h2>3. Quais dados o app trata, e onde cada um fica</h2>
+<table>
+<thead>
+<tr>
+<th>Dado</th>
+<th>O que é</th>
+<th>Onde fica</th>
+<th>Sai do aparelho?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conteúdo clínico</td>
+<td>O que você dita, a transcrição, as notas e anamneses, e o apelido ou as iniciais do paciente que você digitar</td>
+<td>Banco de dados local do app, no seu iPhone</td>
+<td>Não, a menos que você exporte, compartilhe ou copie</td>
+</tr>
+<tr>
+<td>Assinatura</td>
+<td>Situação da sua assinatura (em teste, ativa, vencida)</td>
+<td>Verificada pelo app diretamente com a Apple; dados de cartão e pagamento ficam só com a Apple</td>
+<td>Fica com a Apple, que processa o pagamento. Nós não recebemos</td>
+</tr>
+<tr>
+<td>Face ID, se você ativar o bloqueio do app</td>
+<td>Usado só para desbloquear o app</td>
+<td>Gerenciado pelo iOS; o Alinhavo nunca recebe o dado biométrico, só a confirmação "autenticado"</td>
+<td>Não</td>
+</tr>
+<tr>
+<td>Preferências do app</td>
+<td>Por exemplo: se você já aceitou o aviso de uso e se o bloqueio está ativo</td>
+<td>Local, no seu iPhone</td>
+<td>Não</td>
+</tr>
+</tbody>
+</table>
+<p>Não coletamos dados de uso (analytics), não usamos rastreadores, não temos SDKs de terceiros no app e não operamos nenhum servidor que receba seus dados.</p>
+<p>Esta versão do app não acessa o seu Calendário nem pede essa permissão.</p>
+<h2>4. Por que tratamos cada dado (base legal, LGPD)</h2>
+<ul>
+<li><strong>Conteúdo clínico</strong>: para que você, profissional, registre e organize o atendimento dos seus pacientes, como execução do contrato de uso do app (art. 7º, V). O Alinhavo é uma ferramenta local sua: diante dos seus pacientes, quem controla esses dados é você (item 5).</li>
+<li><strong>Assinatura</strong>: para viabilizar a cobrança do serviço, como execução de contrato (art. 7º, V).</li>
+<li><strong>Face ID</strong>: para proteger o acesso ao app, com o seu consentimento ao ativar a opção (art. 7º, I). O dado biométrico nunca chega até nós.</li>
+</ul>
+<h2>5. Dados de pacientes: o seu papel como profissional</h2>
+<p>O conteúdo que você registra no Alinhavo sobre seus pacientes é dado de saúde, um dado sensível nos termos do art. 11 da LGPD. Diante dos seus pacientes, <strong>você é o controlador desses dados</strong>: o Alinhavo é a ferramenta local que você usa e não tem acesso a esse conteúdo. Cabe a você obter o consentimento adequado dos pacientes e cumprir as regras de sigilo e de prontuário da sua profissão, como faria com um prontuário em papel ou em qualquer outro sistema.</p>
+<p>Recomendamos identificar o paciente por apelido ou iniciais, nunca pelo nome completo.</p>
+<h2>6. Como seus dados são protegidos no aparelho</h2>
+<ul>
+<li>O banco de dados do app usa a proteção de arquivos do iOS: os dados ficam criptografados até o primeiro desbloqueio do iPhone depois de ligado.</li>
+<li>As notas <strong>não vão para o backup do iCloud</strong>, nem para o backup do aparelho no computador. Isso protege o conteúdo, mas também quer dizer que, <strong>se você perder o iPhone, trocar de aparelho ou apagá-lo, as notas se perdem</strong>. Exporte em PDF e guarde o que precisar manter, do jeito que você já faz com o seu prontuário. O Conselho Federal de Psicologia pede guardar o registro documental por no mínimo 5 anos (Resolução CFP nº 01/2009, art. 4º, § 1º). O prazo pode ser maior, por exemplo em serviços de saúde (20 anos, Lei nº 13.787/2018) e no atendimento a crianças e adolescentes. Antes de apagar, confira qual prazo vale para o seu caso.</li>
+<li>Se você ativar o bloqueio com Face ID, as notas só abrem depois da autenticação.</li>
+</ul>
+<h2>7. Por quanto tempo os dados ficam, e como apagar</h2>
+<p>Nós não guardamos nenhum dado clínico seu: ele nunca chega até nós. No seu iPhone, os dados ficam enquanto você mantiver o app instalado e não os apagar.</p>
+<p><strong>Como apagar:</strong>
+- <strong>Uma nota:</strong> na lista de notas, deslize a nota e toque em "Apagar". Ela some na hora, e o PDF temporário dela, se houver, é apagado junto.
+- <strong>Todas as notas:</strong> em <strong>Ajustes do app → Apagar todas as notas</strong>. Os PDFs temporários que sobraram também são apagados.
+- <strong>O apelido do paciente</strong> fica dentro da nota e é apagado junto com ela. Nesta versão, o app guarda só notas (incluindo anamneses): não há cadastro de paciente nem de consulta. Quando esses recursos chegarem, esta política será atualizada.
+- <strong>Tudo:</strong> <strong>desinstalar o app apaga todos os dados do Alinhavo do seu iPhone</strong>, de forma definitiva. Como as notas ficam fora do backup, nenhuma cópia delas fica em backup.</p>
+<p><strong>O que pode ficar depois de apagar:</strong>
+- Por limitação técnica do sistema de banco de dados do iOS, um registro apagado pode continuar no arquivo do banco, em espaço marcado como livre, até ser sobrescrito por dados novos. Esse arquivo fica criptografado, dentro da área protegida do app e fora do backup, e o app não volta a mostrar o registro. Ao desinstalar o app, o iOS descarta o arquivo e as chaves que o protegem.
+- <strong>O que você exportou ou copiou fica fora do alcance do app.</strong> Um PDF compartilhado (por exemplo, salvo em Arquivos ou enviado por mensagem) continua onde você o salvou ou enviou, sob as regras desse app ou serviço. O texto copiado fica na área de transferência do iPhone até você copiar outra coisa e, se a Área de Transferência Universal da Apple estiver ativa, pode ficar disponível nos seus outros aparelhos Apple conectados à mesma conta. Apagar a nota no Alinhavo não apaga essas cópias.</p>
+<h2>8. Com quem compartilhamos dados</h2>
+<ul>
+<li><strong>Apple</strong>: processa o pagamento da assinatura e fornece os recursos do sistema que o app usa no aparelho (reconhecimento de fala, Apple Intelligence e Face ID). A Apple tem sua própria política de privacidade para esses serviços.</li>
+<li><strong>Mais ninguém.</strong> Não vendemos, alugamos nem compartilhamos dados, porque não recebemos dados de pacientes.</li>
+</ul>
+<h2>9. Seus direitos como titular (LGPD, art. 18)</h2>
+<p>Como não guardamos seus dados clínicos, você exerce os direitos de acesso, correção e exclusão diretamente no app: pode ver, editar e apagar suas notas a qualquer momento (item 7). Para qualquer outro pedido relacionado à LGPD, escreva para <strong>amaralswift@gmail.com</strong>.</p>
+<h2>10. Crianças e adolescentes</h2>
+<p>O Alinhavo é destinado a profissionais de saúde maiores de 18 anos, com foco em psicólogos. Não é destinado a crianças ou adolescentes.</p>
+<h2>11. Alterações a esta política</h2>
+<p>Podemos atualizar esta política para refletir mudanças no app ou na lei. Mudanças relevantes serão informadas nas notas da versão na App Store e pela data de "Última atualização" no topo desta página, antes de entrarem em vigor. Se uma versão futura passar a usar o Calendário ou outro recurso que trate dados de outro jeito, esta política será atualizada antes.</p>
+<h2>12. Contato e Encarregado (DPO)</h2>
+<p>Ainda não há um Encarregado de Proteção de Dados (DPO) nomeado formalmente. Para qualquer dúvida sobre esta política ou sobre o tratamento de dados no Alinhavo: <strong>amaralswift@gmail.com</strong>.</p>
 </main>
-<footer>Evolução — contato: amaralswift@gmail.com</footer>
+<footer><a href="index.html">Alinhavo</a> — contato: amaralswift@gmail.com</footer>
 </body>
 </html>
