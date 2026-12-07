@@ -9,11 +9,11 @@
 <body>
 <main>
 <h1>Política de Privacidade do Alinhavo</h1>
-<p class="atualizado">Última atualização: 29 de novembro de 2026</p>
+<p class="atualizado">Última atualização: 7 de dezembro de 2026</p>
 <h2>1. Quem é o controlador dos seus dados</h2>
 <p>Para fins da Lei Geral de Proteção de Dados (LGPD), o controlador dos dados tratados pelo Alinhavo é <strong>Gabriel do Amaral de Oliveira</strong>, pessoa física, contato: <strong>amaralswift@gmail.com</strong>.</p>
 <h2>2. O princípio central: o conteúdo clínico não sai do seu aparelho</h2>
-<p>O Alinhavo foi desenhado para que o dado mais sensível que ele trata (o conteúdo das suas sessões) fique no seu iPhone. Nenhum áudio, nenhuma transcrição e nenhuma nota passa por servidores nossos ou de terceiros. O app usa só recursos de IA que rodam no próprio aparelho: o reconhecimento de fala da Apple para transcrever o ditado e o modelo local da Apple Intelligence para organizar a nota. O app não faz nenhuma chamada de rede com conteúdo clínico.</p>
+<p>O Alinhavo foi desenhado para que o dado mais sensível que ele trata (o conteúdo das suas sessões) fique no seu iPhone. Nenhum áudio, nenhuma transcrição e nenhuma nota passa por servidores nossos ou de terceiros. O app usa só recursos de IA que rodam no próprio aparelho: o reconhecimento de fala da Apple para transcrever o ditado e o modelo local da Apple Intelligence para organizar a nota. O app não faz nenhuma chamada de rede com conteúdo clínico. O microfone só fica ligado enquanto a tela de ditado está aberta, e o app não grava áudio.</p>
 <p>O conteúdo só sai do app quando <strong>você</strong> decide: ao exportar um PDF, compartilhar ou copiar o texto de uma nota (ver item 7).</p>
 <h2>3. Quais dados o app trata, e onde cada um fica</h2>
 <table>
@@ -33,32 +33,39 @@
 <td>Não, a menos que você exporte, compartilhe ou copie</td>
 </tr>
 <tr>
+<td>Pacientes e consultas</td>
+<td>O apelido ou as iniciais do paciente; data, hora e duração de cada consulta; status (pendente, confirmado, realizado, cancelou, faltou); série semanal; e a frequência que o app calcula a partir disso</td>
+<td>Banco de dados local do app, no seu iPhone, fora do backup</td>
+<td>Não</td>
+</tr>
+<tr>
 <td>Assinatura</td>
 <td>Situação da sua assinatura (em teste, ativa, vencida)</td>
 <td>Verificada pelo app diretamente com a Apple; dados de cartão e pagamento ficam só com a Apple</td>
 <td>Fica com a Apple, que processa o pagamento. Nós não recebemos</td>
 </tr>
 <tr>
-<td>Face ID, se você ativar o bloqueio do app</td>
-<td>Usado só para desbloquear o app</td>
+<td>Face ID ou código do iPhone (bloqueio do app)</td>
+<td>Usado só para desbloquear o app. O bloqueio fica sempre ligado quando o iPhone tem Face ID ou código; em Ajustes do app você escolhe depois de quanto tempo ele bloqueia.</td>
 <td>Gerenciado pelo iOS; o Alinhavo nunca recebe o dado biométrico, só a confirmação "autenticado"</td>
 <td>Não</td>
 </tr>
 <tr>
 <td>Preferências do app</td>
-<td>Por exemplo: se você já aceitou o aviso de uso e se o bloqueio está ativo</td>
+<td>Por exemplo: se você já aceitou o aviso de uso, o tempo de bloqueio escolhido, as dicas de uso já vistas e se o app já pediu avaliação nesta versão</td>
 <td>Local, no seu iPhone</td>
 <td>Não</td>
 </tr>
 </tbody>
 </table>
 <p>Não coletamos dados de uso (analytics), não usamos rastreadores, não temos SDKs de terceiros no app e não operamos nenhum servidor que receba seus dados.</p>
+<p>Quando o app pede que você avalie o Alinhavo, o pedido é feito pelo próprio iOS. A nota e o comentário, se você der, vão para a Apple pela App Store, não para nós.</p>
 <p>Esta versão do app não acessa o seu Calendário nem pede essa permissão.</p>
 <h2>4. Por que tratamos cada dado (base legal, LGPD)</h2>
 <ul>
-<li><strong>Conteúdo clínico</strong>: para que você, profissional, registre e organize o atendimento dos seus pacientes, como execução do contrato de uso do app (art. 7º, V). O Alinhavo é uma ferramenta local sua: diante dos seus pacientes, quem controla esses dados é você (item 5).</li>
+<li><strong>Conteúdo clínico, pacientes e consultas</strong>: para que você, profissional, registre e organize o atendimento dos seus pacientes, como execução do contrato de uso do app (art. 7º, V). O Alinhavo é uma ferramenta local sua: diante dos seus pacientes, quem controla esses dados é você (item 5).</li>
 <li><strong>Assinatura</strong>: para viabilizar a cobrança do serviço, como execução de contrato (art. 7º, V).</li>
-<li><strong>Face ID</strong>: para proteger o acesso ao app, com o seu consentimento ao ativar a opção (art. 7º, I). O dado biométrico nunca chega até nós.</li>
+<li><strong>Bloqueio do app (Face ID ou código do iPhone)</strong>: para proteger o acesso ao conteúdo clínico no aparelho. A verificação é feita pelo iOS: o Alinhavo não recebe nem guarda o dado biométrico, só a confirmação "autenticado".</li>
 </ul>
 <h2>5. Dados de pacientes: o seu papel como profissional</h2>
 <p>O conteúdo que você registra no Alinhavo sobre seus pacientes é dado de saúde, um dado sensível nos termos do art. 11 da LGPD. Diante dos seus pacientes, <strong>você é o controlador desses dados</strong>: o Alinhavo é a ferramenta local que você usa e não tem acesso a esse conteúdo. Cabe a você obter o consentimento adequado dos pacientes e cumprir as regras de sigilo e de prontuário da sua profissão, como faria com um prontuário em papel ou em qualquer outro sistema.</p>
@@ -67,25 +74,31 @@
 <ul>
 <li>O banco de dados do app usa a proteção de arquivos do iOS: os dados ficam criptografados até o primeiro desbloqueio do iPhone depois de ligado.</li>
 <li>As notas <strong>não vão para o backup do iCloud</strong>, nem para o backup do aparelho no computador. Isso protege o conteúdo, mas também quer dizer que, <strong>se você perder o iPhone, trocar de aparelho ou apagá-lo, as notas se perdem</strong>. Exporte em PDF e guarde o que precisar manter, do jeito que você já faz com o seu prontuário. O Conselho Federal de Psicologia pede guardar o registro documental por no mínimo 5 anos (Resolução CFP nº 01/2009, art. 4º, § 1º). O prazo pode ser maior, por exemplo em serviços de saúde (20 anos, Lei nº 13.787/2018) e no atendimento a crianças e adolescentes. Antes de apagar, confira qual prazo vale para o seu caso.</li>
-<li>Se você ativar o bloqueio com Face ID, as notas só abrem depois da autenticação.</li>
+<li>Pacientes e consultas ficam no mesmo banco, também fora do backup: se o iPhone for perdido, trocado ou apagado, eles se perdem junto com as notas.</li>
+<li>O app pede Face ID (ou o código do iPhone) para abrir. Em <strong>Ajustes do app → Bloquear após</strong>, você escolhe se ele bloqueia na hora (padrão), depois de 1 minuto ou depois de 5 minutos fora da tela. Em um iPhone sem código configurado, o app não tem como bloquear.</li>
 </ul>
 <h2>7. Por quanto tempo os dados ficam, e como apagar</h2>
 <p>Nós não guardamos nenhum dado clínico seu: ele nunca chega até nós. No seu iPhone, os dados ficam enquanto você mantiver o app instalado e não os apagar.</p>
-<p><strong>Como apagar:</strong>
-- <strong>Uma nota:</strong> na lista de notas, deslize a nota e toque em "Apagar". Ela some na hora, e o PDF temporário dela, se houver, é apagado junto.
-- <strong>Todas as notas:</strong> em <strong>Ajustes do app → Apagar todas as notas</strong>. Os PDFs temporários que sobraram também são apagados.
-- <strong>O apelido do paciente</strong> fica dentro da nota e é apagado junto com ela. Nesta versão, o app guarda só notas (incluindo anamneses): não há cadastro de paciente nem de consulta. Quando esses recursos chegarem, esta política será atualizada.
-- <strong>Tudo:</strong> <strong>desinstalar o app apaga todos os dados do Alinhavo do seu iPhone</strong>, de forma definitiva. Como as notas ficam fora do backup, nenhuma cópia delas fica em backup.</p>
-<p><strong>O que pode ficar depois de apagar:</strong>
-- Por limitação técnica do sistema de banco de dados do iOS, um registro apagado pode continuar no arquivo do banco, em espaço marcado como livre, até ser sobrescrito por dados novos. Esse arquivo fica criptografado, dentro da área protegida do app e fora do backup, e o app não volta a mostrar o registro. Ao desinstalar o app, o iOS descarta o arquivo e as chaves que o protegem.
-- <strong>O que você exportou ou copiou fica fora do alcance do app.</strong> Um PDF compartilhado (por exemplo, salvo em Arquivos ou enviado por mensagem) continua onde você o salvou ou enviou, sob as regras desse app ou serviço. O texto copiado fica na área de transferência do iPhone até você copiar outra coisa e, se a Área de Transferência Universal da Apple estiver ativa, pode ficar disponível nos seus outros aparelhos Apple conectados à mesma conta. Apagar a nota no Alinhavo não apaga essas cópias.</p>
+<p><strong>Como apagar:</strong></p>
+<ul>
+<li><strong>Uma nota:</strong> na lista de notas, deslize a nota e toque em "Apagar". Ela some na hora, e o PDF temporário dela, se houver, é apagado junto.</li>
+<li><strong>Todas as notas:</strong> em <strong>Ajustes do app → Apagar todas as notas</strong>. Isso apaga as notas, mas <strong>não apaga pacientes nem consultas</strong>. Os PDFs temporários que sobraram também são apagados.</li>
+<li><strong>Um paciente:</strong> em Pacientes, abra o paciente e toque em "Apagar paciente". Se houver notas ou consultas ligadas, você escolhe entre: manter as notas (o cadastro e as consultas são apagados, e as notas continuam com o apelido); apagar o paciente, as notas e as consultas (havendo notas, o app pede uma segunda confirmação); ou só arquivar (arquivar não apaga nada: o paciente só sai da lista principal). Notas com o mesmo apelido que não estejam ligadas ao paciente continuam guardadas.</li>
+<li><strong>Uma consulta:</strong> na Agenda, abra a consulta e toque em "Apagar consulta". Em uma série semanal, escolha só aquela ou aquela e as próximas. As anteriores ficam, e a nota ligada à consulta continua guardada.</li>
+<li><strong>Tudo:</strong> <strong>desinstalar o app apaga todos os dados do Alinhavo do seu iPhone</strong>, de forma definitiva. Como as notas ficam fora do backup, nenhuma cópia delas fica em backup. O mesmo vale para pacientes e consultas.</li>
+</ul>
+<p><strong>O que pode ficar depois de apagar:</strong></p>
+<ul>
+<li>Por limitação técnica do sistema de banco de dados do iOS, um registro apagado pode continuar por um tempo nos arquivos do banco (inclusive no arquivo de registro de alterações) até ser sobrescrito. Esses arquivos ficam criptografados, dentro da área protegida do app e fora do backup, e o app não volta a mostrar o registro. Ao desinstalar o app, o iOS descarta os arquivos e as chaves que os protegem.</li>
+<li><strong>O que você exportou ou copiou fica fora do alcance do app.</strong> Um PDF compartilhado (por exemplo, salvo em Arquivos ou enviado por mensagem) continua onde você o salvou ou enviou, sob as regras desse app ou serviço. O texto copiado fica na área de transferência do iPhone até você copiar outra coisa e, se a Área de Transferência Universal da Apple estiver ativa, pode ficar disponível nos seus outros aparelhos Apple conectados à mesma conta. Apagar a nota ou o paciente no Alinhavo não apaga essas cópias.</li>
+</ul>
 <h2>8. Com quem compartilhamos dados</h2>
 <ul>
 <li><strong>Apple</strong>: processa o pagamento da assinatura e fornece os recursos do sistema que o app usa no aparelho (reconhecimento de fala, Apple Intelligence e Face ID). A Apple tem sua própria política de privacidade para esses serviços.</li>
 <li><strong>Mais ninguém.</strong> Não vendemos, alugamos nem compartilhamos dados, porque não recebemos dados de pacientes.</li>
 </ul>
 <h2>9. Seus direitos como titular (LGPD, art. 18)</h2>
-<p>Como não guardamos seus dados clínicos, você exerce os direitos de acesso, correção e exclusão diretamente no app: pode ver, editar e apagar suas notas a qualquer momento (item 7). Para qualquer outro pedido relacionado à LGPD, escreva para <strong>amaralswift@gmail.com</strong>.</p>
+<p>Como não guardamos seus dados clínicos, você exerce os direitos de acesso, correção e exclusão diretamente no app: pode ver, editar e apagar as seções das suas notas, seus pacientes e suas consultas a qualquer momento (item 7). A transcrição do ditado fica guardada junto com a nota e nem sempre aparece na tela; ela é apagada quando você apaga a nota. Para qualquer outro pedido relacionado à LGPD, escreva para <strong>amaralswift@gmail.com</strong>.</p>
 <h2>10. Crianças e adolescentes</h2>
 <p>O Alinhavo é destinado a profissionais de saúde maiores de 18 anos, com foco em psicólogos. Não é destinado a crianças ou adolescentes.</p>
 <h2>11. Alterações a esta política</h2>
