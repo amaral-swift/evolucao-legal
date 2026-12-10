@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Política de Privacidade do Alinhavo</h1>
-<p class="atualizado">Última atualização: 7 de dezembro de 2026</p>
+<p class="atualizado">Última atualização: 10 de dezembro de 2026</p>
 <h2>1. Quem é o controlador dos seus dados</h2>
 <p>Para fins da Lei Geral de Proteção de Dados (LGPD), o controlador dos dados tratados pelo Alinhavo é <strong>Gabriel do Amaral de Oliveira</strong>, pessoa física, contato: <strong>amaralswift@gmail.com</strong>.</p>
 <h2>2. O princípio central: o conteúdo clínico não sai do seu aparelho</h2>
@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td>Assinatura</td>
-<td>Situação da sua assinatura (em teste, ativa, vencida)</td>
+<td>Situação da sua assinatura (em teste, ativa, vencida) e se já houve teste ou assinatura antes, para decidir se há notas grátis</td>
 <td>Verificada pelo app diretamente com a Apple; dados de cartão e pagamento ficam só com a Apple</td>
 <td>Fica com a Apple, que processa o pagamento. Nós não recebemos</td>
 </tr>
@@ -56,6 +56,12 @@
 <td>Local, no seu iPhone</td>
 <td>Não</td>
 </tr>
+<tr>
+<td>Contador de notas grátis</td>
+<td>Até 3 identificadores aleatórios de notas já finalizadas, gerados pelo app, para saber se as 3 notas grátis acabaram</td>
+<td>Keychain do seu iPhone, só neste aparelho (sem iCloud)</td>
+<td>Não</td>
+</tr>
 </tbody>
 </table>
 <p>Não coletamos dados de uso (analytics), não usamos rastreadores, não temos SDKs de terceiros no app e não operamos nenhum servidor que receba seus dados.</p>
@@ -65,6 +71,7 @@
 <ul>
 <li><strong>Conteúdo clínico, pacientes e consultas</strong>: para que você, profissional, registre e organize o atendimento dos seus pacientes, como execução do contrato de uso do app (art. 7º, V). O Alinhavo é uma ferramenta local sua: diante dos seus pacientes, quem controla esses dados é você (item 5).</li>
 <li><strong>Assinatura</strong>: para viabilizar a cobrança do serviço, como execução de contrato (art. 7º, V).</li>
+<li><strong>Contador de notas grátis</strong>: para controlar a oferta de notas grátis do app, como execução de contrato e procedimentos preliminares (art. 7º, V).</li>
 <li><strong>Bloqueio do app (Face ID ou código do iPhone)</strong>: para proteger o acesso ao conteúdo clínico no aparelho. A verificação é feita pelo iOS: o Alinhavo não recebe nem guarda o dado biométrico, só a confirmação "autenticado".</li>
 </ul>
 <h2>5. Dados de pacientes: o seu papel como profissional</h2>
@@ -76,16 +83,17 @@
 <li>As notas <strong>não vão para o backup do iCloud</strong>, nem para o backup do aparelho no computador. Isso protege o conteúdo, mas também quer dizer que, <strong>se você perder o iPhone, trocar de aparelho ou apagá-lo, as notas se perdem</strong>. Exporte em PDF e guarde o que precisar manter, do jeito que você já faz com o seu prontuário. O Conselho Federal de Psicologia pede guardar o registro documental por no mínimo 5 anos (Resolução CFP nº 01/2009, art. 4º, § 1º). O prazo pode ser maior, por exemplo em serviços de saúde (20 anos, Lei nº 13.787/2018) e no atendimento a crianças e adolescentes. Antes de apagar, confira qual prazo vale para o seu caso.</li>
 <li>Pacientes e consultas ficam no mesmo banco, também fora do backup: se o iPhone for perdido, trocado ou apagado, eles se perdem junto com as notas.</li>
 <li>O app pede Face ID (ou o código do iPhone) para abrir. Em <strong>Ajustes do app → Bloquear após</strong>, você escolhe se ele bloqueia na hora (padrão), depois de 1 minuto ou depois de 5 minutos fora da tela. Em um iPhone sem código configurado, o app não tem como bloquear.</li>
+<li>O app guarda no Keychain do seu iPhone, só neste aparelho, quantas notas grátis você já usou (até 3 identificadores aleatórios gerados pelo app). Esse registro não contém conteúdo de nota nem dado de paciente, não vai para o iCloud nem para nenhum servidor, e pode continuar no aparelho se você apagar e reinstalar o app. Em um aparelho novo ou restaurado, a contagem pode recomeçar.</li>
 </ul>
 <h2>7. Por quanto tempo os dados ficam, e como apagar</h2>
 <p>Nós não guardamos nenhum dado clínico seu: ele nunca chega até nós. No seu iPhone, os dados ficam enquanto você mantiver o app instalado e não os apagar.</p>
 <p><strong>Como apagar:</strong></p>
 <ul>
 <li><strong>Uma nota:</strong> na lista de notas, deslize a nota e toque em "Apagar". Ela some na hora, e o PDF temporário dela, se houver, é apagado junto.</li>
-<li><strong>Todas as notas:</strong> em <strong>Ajustes do app → Apagar todas as notas</strong>. Isso apaga as notas, mas <strong>não apaga pacientes nem consultas</strong>. Os PDFs temporários que sobraram também são apagados.</li>
+<li><strong>Todas as notas:</strong> em <strong>Ajustes do app → Apagar todas as notas</strong>. Isso apaga as notas, mas <strong>não apaga pacientes nem consultas</strong>. Os PDFs temporários que sobraram também são apagados. "Apagar todas as notas" e apagar uma nota não devolvem as notas grátis já usadas.</li>
 <li><strong>Um paciente:</strong> em Pacientes, abra o paciente e toque em "Apagar paciente". Se houver notas ou consultas ligadas, você escolhe entre: manter as notas (o cadastro e as consultas são apagados, e as notas continuam com o apelido); apagar o paciente, as notas e as consultas (havendo notas, o app pede uma segunda confirmação); ou só arquivar (arquivar não apaga nada: o paciente só sai da lista principal). Notas com o mesmo apelido que não estejam ligadas ao paciente continuam guardadas.</li>
 <li><strong>Uma consulta:</strong> na Agenda, abra a consulta e toque em "Apagar consulta". Em uma série semanal, escolha só aquela ou aquela e as próximas. As anteriores ficam, e a nota ligada à consulta continua guardada.</li>
-<li><strong>Tudo:</strong> <strong>desinstalar o app apaga todos os dados do Alinhavo do seu iPhone</strong>, de forma definitiva. Como as notas ficam fora do backup, nenhuma cópia delas fica em backup. O mesmo vale para pacientes e consultas.</li>
+<li><strong>Tudo:</strong> <strong>desinstalar o app apaga os dados do Alinhavo do seu iPhone</strong>, de forma definitiva: notas, pacientes e consultas. A única exceção é o contador de notas grátis (item 6), que fica no Keychain do iOS e pode continuar no aparelho depois de desinstalar. Esse contador só some se você restaurar o iPhone de fábrica. Como as notas ficam fora do backup, nenhuma cópia delas fica em backup.</li>
 </ul>
 <p><strong>O que pode ficar depois de apagar:</strong></p>
 <ul>
